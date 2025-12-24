@@ -1,0 +1,48 @@
+# Scalable LMS Platform
+
+A full-stack, production-grade Learning Management System built with Next.js, Node.js, PostgreSQL, and Socket.IO.
+
+## Tech Stack
+
+**Frontend**: Next.js 15, TypeScript, Tailwind CSS  
+**Backend**: Node.js, Express.js, REST APIs, Socket.IO  
+**Database**: PostgreSQL, Prisma ORM, Redis  
+**DevOps**: Docker, GitHub Actions
+
+## Features
+
+- Student & Instructor Dashboards
+- JWT-based Authentication with Role-Based Access Control
+- Course & Lesson Management System
+- Assignment Submission & Grading
+- Real-Time Notifications & Chat (Socket.IO)
+- File & Video Upload System
+- Mock Payment Integration (Stripe)
+- Admin Panel with Analytics
+
+## Project Structure
+
+```
+scalable-lms-platform/
+├── frontend/          # Next.js App
+├── backend/           # Express.js API + Socket.IO
+├── docker-compose.yml # PostgreSQL + Redis
+└── .github/workflows/ # CI/CD Pipelines
+```
+
+## Getting Started
+
+```bash
+# Start DB and Redis
+docker compose up -d
+
+# Backend
+cd backend && npm install && npm run dev
+
+# Frontend
+cd frontend && npm install && npm run dev
+```
+
+## Environment Variables
+
+Copy `.env.example` to `.env` in each directory and fill in the values.
