@@ -48,3 +48,4 @@ cd frontend && npm install && npm run dev
 Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: ci: add Prisma schema validation step 2025-12-25 0
 // wip: chore: configure monorepo directory structure 2025-12-25 1
+// wip: chore: add eslint config for backend 2025-12-25 5
