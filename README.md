@@ -50,3 +50,4 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: chore: configure monorepo directory structure 2025-12-25 1
 // wip: chore: add eslint config for backend 2025-12-25 5
 // wip: docs: update README with project overview 2025-12-26 0
+// wip: chore: add eslint config for backend 2025-12-26 2
