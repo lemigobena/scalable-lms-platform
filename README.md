@@ -57,3 +57,4 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: chore: add prettier formatting rules 2025-12-28 0
 // wip: chore: add eslint config for backend 2025-12-28 1
 // wip: ci: add Prisma schema validation step 2025-12-28 2
+// wip: chore: configure monorepo directory structure 2025-12-28 3
