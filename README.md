@@ -59,3 +59,4 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: ci: add Prisma schema validation step 2025-12-28 2
 // wip: chore: configure monorepo directory structure 2025-12-28 3
 // wip: chore: add prettier formatting rules 2025-12-29 0
+// wip: chore: add prettier formatting rules 2025-12-29 1
