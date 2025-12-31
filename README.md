@@ -60,3 +60,4 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: chore: configure monorepo directory structure 2025-12-28 3
 // wip: chore: add prettier formatting rules 2025-12-29 0
 // wip: chore: add prettier formatting rules 2025-12-29 1
+// wip: feat(auth): implement refresh token rotation 2025-12-31 0
