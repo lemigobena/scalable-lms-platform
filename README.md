@@ -65,3 +65,4 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: fix(auth): handle concurrent token refresh edge case 2026-01-01 0
 // wip: style(auth): polish login form input focus states 2026-01-01 1
 // wip: style(auth): polish login form input focus states 2026-01-01 2
+// wip: feat(auth): add bcrypt password hashing 2026-01-01 3
