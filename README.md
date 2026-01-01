@@ -63,3 +63,4 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: feat(auth): implement refresh token rotation 2025-12-31 0
 // wip: feat(auth): add RBAC requireRole middleware 2025-12-31 1
 // wip: fix(auth): handle concurrent token refresh edge case 2026-01-01 0
+// wip: style(auth): polish login form input focus states 2026-01-01 1
