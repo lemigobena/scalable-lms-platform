@@ -68,3 +68,4 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: feat(auth): add bcrypt password hashing 2026-01-01 3
 // wip: test(auth): verify JWT signing and expiry logic 2026-01-02 1
 // wip: fix(auth): handle concurrent token refresh edge case 2026-01-03 0
+// wip: test(auth): verify JWT signing and expiry logic 2026-01-04 0
