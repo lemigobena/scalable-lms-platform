@@ -60,3 +60,16 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: chore: configure monorepo directory structure 2025-12-28 3
 // wip: chore: add prettier formatting rules 2025-12-29 0
 // wip: chore: add prettier formatting rules 2025-12-29 1
+// wip: feat(auth): implement refresh token rotation 2025-12-31 0
+// wip: feat(auth): add RBAC requireRole middleware 2025-12-31 1
+// wip: fix(auth): handle concurrent token refresh edge case 2026-01-01 0
+// wip: style(auth): polish login form input focus states 2026-01-01 1
+// wip: style(auth): polish login form input focus states 2026-01-01 2
+// wip: feat(auth): add bcrypt password hashing 2026-01-01 3
+// wip: test(auth): verify JWT signing and expiry logic 2026-01-02 1
+// wip: fix(auth): handle concurrent token refresh edge case 2026-01-03 0
+// wip: test(auth): verify JWT signing and expiry logic 2026-01-04 0
+// wip: feat(auth): add RBAC requireRole middleware 2026-01-05 0
+// wip: style(auth): polish login form input focus states 2026-01-05 1
+// wip: feat(auth): implement refresh token rotation 2026-01-05 2
+// wip: style(auth): polish login form input focus states 2026-01-05 3
