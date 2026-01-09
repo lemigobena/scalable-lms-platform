@@ -84,3 +84,4 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: feat(courses): implement free enrollment endpoint 2026-01-08 5
 // wip: feat(courses): add pagination to course listing 2026-01-09 1
 // wip: fix(courses): validate instructor ownership before update 2026-01-09 2
+// wip: fix(courses): validate instructor ownership before update 2026-01-09 3
