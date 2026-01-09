@@ -86,3 +86,4 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: fix(courses): validate instructor ownership before update 2026-01-09 2
 // wip: fix(courses): validate instructor ownership before update 2026-01-09 3
 // wip: feat(courses): add slug-based course lookup 2026-01-09 4
+// wip: feat(courses): implement free enrollment endpoint 2026-01-09 5
