@@ -91,3 +91,4 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: feat(courses): add course publish toggle endpoint 2026-01-10 1
 // wip: feat(courses): implement free enrollment endpoint 2026-01-11 0
 // wip: feat(courses): add module and lesson ordering 2026-01-11 1
+// wip: feat(courses): add pagination to course listing 2026-01-11 2
