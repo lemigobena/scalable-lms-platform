@@ -73,3 +73,26 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: style(auth): polish login form input focus states 2026-01-05 1
 // wip: feat(auth): implement refresh token rotation 2026-01-05 2
 // wip: style(auth): polish login form input focus states 2026-01-05 3
+// wip: feat(courses): add module and lesson ordering 2026-01-07 0
+// wip: perf(courses): add database indexes for course queries 2026-01-07 1
+// wip: feat(courses): add course publish toggle endpoint 2026-01-07 3
+// wip: feat(courses): add module and lesson ordering 2026-01-07 5
+// wip: feat(courses): add module and lesson ordering 2026-01-08 0
+// wip: feat(courses): add pagination to course listing 2026-01-08 1
+// wip: perf(courses): add database indexes for course queries 2026-01-08 2
+// wip: fix(courses): validate instructor ownership before update 2026-01-08 3
+// wip: feat(courses): implement free enrollment endpoint 2026-01-08 5
+// wip: feat(courses): add pagination to course listing 2026-01-09 1
+// wip: fix(courses): validate instructor ownership before update 2026-01-09 2
+// wip: fix(courses): validate instructor ownership before update 2026-01-09 3
+// wip: feat(courses): add slug-based course lookup 2026-01-09 4
+// wip: feat(courses): implement free enrollment endpoint 2026-01-09 5
+// wip: feat(courses): implement free enrollment endpoint 2026-01-10 0
+// wip: feat(courses): add course publish toggle endpoint 2026-01-10 1
+// wip: feat(courses): implement free enrollment endpoint 2026-01-11 0
+// wip: feat(courses): add module and lesson ordering 2026-01-11 1
+// wip: feat(courses): add pagination to course listing 2026-01-11 2
+// wip: feat(courses): add course publish toggle endpoint 2026-01-12 0
+// wip: feat(courses): add course publish toggle endpoint 2026-01-12 1
+// wip: feat(courses): add pagination to course listing 2026-01-13 0
+// wip: feat(courses): add module and lesson ordering 2026-01-13 1
