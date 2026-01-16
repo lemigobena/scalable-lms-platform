@@ -99,3 +99,4 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: feat(admin): add recent signups table with role badges 2026-01-15 0
 // wip: style(dashboard): add glassmorphism sidebar and card components 2026-01-15 1
 // wip: style(dashboard): add glassmorphism sidebar and card components 2026-01-16 1
+// wip: style(dashboard): add glassmorphism sidebar and card components 2026-01-16 4
