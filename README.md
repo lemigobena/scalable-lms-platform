@@ -96,3 +96,20 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: feat(courses): add course publish toggle endpoint 2026-01-12 1
 // wip: feat(courses): add pagination to course listing 2026-01-13 0
 // wip: feat(courses): add module and lesson ordering 2026-01-13 1
+// wip: feat(admin): add recent signups table with role badges 2026-01-15 0
+// wip: style(dashboard): add glassmorphism sidebar and card components 2026-01-15 1
+// wip: style(dashboard): add glassmorphism sidebar and card components 2026-01-16 1
+// wip: style(dashboard): add glassmorphism sidebar and card components 2026-01-16 4
+// wip: feat(admin): add recent signups table with role badges 2026-01-17 1
+// wip: style(dashboard): add glassmorphism sidebar and card components 2026-01-17 2
+// wip: style(dashboard): add glassmorphism sidebar and card components 2026-01-18 0
+// wip: feat(dashboard): implement role-based sidebar navigation 2026-01-18 1
+// wip: feat(dashboard): add responsive stat card grid layout 2026-01-18 2
+// wip: style(landing): add gradient hero text and glow CTA effects 2026-01-18 3
+// wip: feat(dashboard): add responsive stat card grid layout 2026-01-18 4
+// wip: feat(dashboard): implement role-based sidebar navigation 2026-01-18 5
+// wip: feat(dashboard): add responsive stat card grid layout 2026-01-18 6
+// wip: feat(admin): add recent signups table with role badges 2026-01-19 0
+// wip: style(landing): add gradient hero text and glow CTA effects 2026-01-19 1
+// wip: feat(dashboard): animate progress bar fill on mount 2026-01-20 0
+// wip: style(dashboard): add glassmorphism sidebar and card components 2026-01-20 1
