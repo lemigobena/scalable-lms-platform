@@ -113,3 +113,4 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: style(landing): add gradient hero text and glow CTA effects 2026-01-19 1
 // wip: feat(dashboard): animate progress bar fill on mount 2026-01-20 0
 // wip: style(dashboard): add glassmorphism sidebar and card components 2026-01-20 1
+// wip: feat(assignments): add late submission detection 2026-01-22 0
