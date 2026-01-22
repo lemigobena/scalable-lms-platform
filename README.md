@@ -114,3 +114,4 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: feat(dashboard): animate progress bar fill on mount 2026-01-20 0
 // wip: style(dashboard): add glassmorphism sidebar and card components 2026-01-20 1
 // wip: feat(assignments): add late submission detection 2026-01-22 0
+// wip: feat(assignments): add instructor bulk grading endpoint 2026-01-22 2
