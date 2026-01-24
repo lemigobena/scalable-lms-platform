@@ -124,3 +124,4 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: fix(assignments): fix upsert conflict on resubmission 2026-01-24 1
 // wip: feat(assignments): add student submission history endpoint 2026-01-24 2
 // wip: fix(assignments): fix upsert conflict on resubmission 2026-01-24 3
+// wip: feat(assignments): add late submission detection 2026-01-24 4
