@@ -134,3 +134,4 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: fix(assignments): fix upsert conflict on resubmission 2026-01-26 0
 // wip: feat(uploads): add file type validation middleware 2026-01-26 1
 // wip: feat(assignments): enforce assignment due date validation 2026-01-26 2
+// wip: feat(assignments): add instructor bulk grading endpoint 2026-01-26 3
