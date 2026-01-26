@@ -113,3 +113,27 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: style(landing): add gradient hero text and glow CTA effects 2026-01-19 1
 // wip: feat(dashboard): animate progress bar fill on mount 2026-01-20 0
 // wip: style(dashboard): add glassmorphism sidebar and card components 2026-01-20 1
+// wip: feat(assignments): add late submission detection 2026-01-22 0
+// wip: feat(assignments): add instructor bulk grading endpoint 2026-01-22 2
+// wip: feat(assignments): add late submission detection 2026-01-22 3
+// wip: feat(assignments): add student submission history endpoint 2026-01-22 4
+// wip: feat(assignments): add student submission history endpoint 2026-01-22 5
+// wip: feat(assignments): add student submission history endpoint 2026-01-22 6
+// wip: feat(assignments): add student submission history endpoint 2026-01-23 1
+// wip: feat(assignments): enforce assignment due date validation 2026-01-24 0
+// wip: fix(assignments): fix upsert conflict on resubmission 2026-01-24 1
+// wip: feat(assignments): add student submission history endpoint 2026-01-24 2
+// wip: fix(assignments): fix upsert conflict on resubmission 2026-01-24 3
+// wip: feat(assignments): add late submission detection 2026-01-24 4
+// wip: feat(assignments): add late submission detection 2026-01-24 5
+// wip: feat(assignments): enforce assignment due date validation 2026-01-24 6
+// wip: feat(assignments): add instructor bulk grading endpoint 2026-01-25 0
+// wip: fix(assignments): fix upsert conflict on resubmission 2026-01-25 1
+// wip: feat(assignments): enforce assignment due date validation 2026-01-25 2
+// wip: feat(assignments): add late submission detection 2026-01-25 3
+// wip: fix(assignments): fix upsert conflict on resubmission 2026-01-26 0
+// wip: feat(uploads): add file type validation middleware 2026-01-26 1
+// wip: feat(assignments): enforce assignment due date validation 2026-01-26 2
+// wip: feat(assignments): add instructor bulk grading endpoint 2026-01-26 3
+// wip: feat(assignments): add late submission detection 2026-01-26 4
+// wip: feat(assignments): add late submission detection 2026-01-26 5
