@@ -138,3 +138,4 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: feat(assignments): add late submission detection 2026-01-26 4
 // wip: feat(assignments): add late submission detection 2026-01-26 5
 // wip: feat(notifications): add bulk mark-all-read endpoint 2026-01-28 0
+// wip: perf(socket): use room-based message broadcasting 2026-01-28 1
