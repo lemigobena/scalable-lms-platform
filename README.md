@@ -137,3 +137,4 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: feat(assignments): add instructor bulk grading endpoint 2026-01-26 3
 // wip: feat(assignments): add late submission detection 2026-01-26 4
 // wip: feat(assignments): add late submission detection 2026-01-26 5
+// wip: feat(notifications): add bulk mark-all-read endpoint 2026-01-28 0
