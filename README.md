@@ -142,3 +142,4 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: feat(socket): broadcast new enrollment notifications in real time 2026-01-29 0
 // wip: feat(socket): implement course chat room join and leave events 2026-01-29 2
 // wip: feat(socket): add real-time user presence tracking 2026-01-29 3
+// wip: feat(socket): implement course chat room join and leave events 2026-01-29 4
