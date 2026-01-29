@@ -140,3 +140,4 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: feat(notifications): add bulk mark-all-read endpoint 2026-01-28 0
 // wip: perf(socket): use room-based message broadcasting 2026-01-28 1
 // wip: feat(socket): broadcast new enrollment notifications in real time 2026-01-29 0
+// wip: feat(socket): implement course chat room join and leave events 2026-01-29 2
