@@ -145,3 +145,4 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: feat(socket): implement course chat room join and leave events 2026-01-29 4
 // wip: fix(socket): handle disconnect cleanup for user rooms 2026-01-29 5
 // wip: feat(socket): implement course chat room join and leave events 2026-01-30 0
+// wip: feat(socket): broadcast new enrollment notifications in real time 2026-01-30 1
