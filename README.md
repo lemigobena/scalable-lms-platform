@@ -151,3 +151,4 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: feat(socket): add real-time user presence tracking 2026-01-30 4
 // wip: fix(socket): handle disconnect cleanup for user rooms 2026-01-30 5
 // wip: perf(socket): use room-based message broadcasting 2026-01-31 0
+// wip: feat(notifications): add bulk mark-all-read endpoint 2026-01-31 1
