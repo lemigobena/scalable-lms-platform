@@ -152,3 +152,4 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: fix(socket): handle disconnect cleanup for user rooms 2026-01-30 5
 // wip: perf(socket): use room-based message broadcasting 2026-01-31 0
 // wip: feat(notifications): add bulk mark-all-read endpoint 2026-01-31 1
+// wip: feat(socket): add JWT auth middleware for WebSocket connections 2026-02-01 0
