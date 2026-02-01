@@ -137,3 +137,21 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: feat(assignments): add instructor bulk grading endpoint 2026-01-26 3
 // wip: feat(assignments): add late submission detection 2026-01-26 4
 // wip: feat(assignments): add late submission detection 2026-01-26 5
+// wip: feat(notifications): add bulk mark-all-read endpoint 2026-01-28 0
+// wip: perf(socket): use room-based message broadcasting 2026-01-28 1
+// wip: feat(socket): broadcast new enrollment notifications in real time 2026-01-29 0
+// wip: feat(socket): implement course chat room join and leave events 2026-01-29 2
+// wip: feat(socket): add real-time user presence tracking 2026-01-29 3
+// wip: feat(socket): implement course chat room join and leave events 2026-01-29 4
+// wip: fix(socket): handle disconnect cleanup for user rooms 2026-01-29 5
+// wip: feat(socket): implement course chat room join and leave events 2026-01-30 0
+// wip: feat(socket): broadcast new enrollment notifications in real time 2026-01-30 1
+// wip: perf(socket): use room-based message broadcasting 2026-01-30 2
+// wip: feat(socket): broadcast new enrollment notifications in real time 2026-01-30 3
+// wip: feat(socket): add real-time user presence tracking 2026-01-30 4
+// wip: fix(socket): handle disconnect cleanup for user rooms 2026-01-30 5
+// wip: perf(socket): use room-based message broadcasting 2026-01-31 0
+// wip: feat(notifications): add bulk mark-all-read endpoint 2026-01-31 1
+// wip: feat(socket): add JWT auth middleware for WebSocket connections 2026-02-01 0
+// wip: feat(socket): implement course chat room join and leave events 2026-02-01 1
+// wip: feat(socket): broadcast new enrollment notifications in real time 2026-02-01 2
