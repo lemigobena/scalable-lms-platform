@@ -154,3 +154,4 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: feat(notifications): add bulk mark-all-read endpoint 2026-01-31 1
 // wip: feat(socket): add JWT auth middleware for WebSocket connections 2026-02-01 0
 // wip: feat(socket): implement course chat room join and leave events 2026-02-01 1
+// wip: feat(socket): broadcast new enrollment notifications in real time 2026-02-01 2
