@@ -160,3 +160,4 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: fix: resolve CORS preflight issue for payment endpoint 2026-02-04 1
 // wip: feat(admin): add course moderation publish and unpublish 2026-02-05 0
 // wip: feat(admin): add course moderation publish and unpublish 2026-02-05 1
+// wip: feat(payments): auto-enroll student after payment confirmation 2026-02-05 2
