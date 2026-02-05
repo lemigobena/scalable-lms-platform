@@ -158,3 +158,4 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: chore: clean up unused imports and lint warnings 2026-02-03 0
 // wip: feat(admin): add paginated user list with role filtering 2026-02-03 1
 // wip: fix: resolve CORS preflight issue for payment endpoint 2026-02-04 1
+// wip: feat(admin): add course moderation publish and unpublish 2026-02-05 0
