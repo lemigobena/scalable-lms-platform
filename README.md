@@ -167,3 +167,4 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: chore: clean up unused imports and lint warnings 2026-02-06 0
 // wip: feat(payments): add payment history endpoint 2026-02-06 1
 // wip: chore: clean up unused imports and lint warnings 2026-02-06 2
+// wip: feat(payments): auto-enroll student after payment confirmation 2026-02-07 0
