@@ -155,3 +155,19 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: feat(socket): add JWT auth middleware for WebSocket connections 2026-02-01 0
 // wip: feat(socket): implement course chat room join and leave events 2026-02-01 1
 // wip: feat(socket): broadcast new enrollment notifications in real time 2026-02-01 2
+// wip: chore: clean up unused imports and lint warnings 2026-02-03 0
+// wip: feat(admin): add paginated user list with role filtering 2026-02-03 1
+// wip: fix: resolve CORS preflight issue for payment endpoint 2026-02-04 1
+// wip: feat(admin): add course moderation publish and unpublish 2026-02-05 0
+// wip: feat(admin): add course moderation publish and unpublish 2026-02-05 1
+// wip: feat(payments): auto-enroll student after payment confirmation 2026-02-05 2
+// wip: perf: add Redis caching strategy for course queries 2026-02-05 3
+// wip: fix: resolve CORS preflight issue for payment endpoint 2026-02-05 4
+// wip: feat(admin): add course moderation publish and unpublish 2026-02-05 6
+// wip: chore: clean up unused imports and lint warnings 2026-02-06 0
+// wip: feat(payments): add payment history endpoint 2026-02-06 1
+// wip: chore: clean up unused imports and lint warnings 2026-02-06 2
+// wip: feat(payments): auto-enroll student after payment confirmation 2026-02-07 0
+// wip: chore: clean up unused imports and lint warnings 2026-02-07 1
+// wip: feat(admin): add course moderation publish and unpublish 2026-02-07 2
+// wip: fix: resolve CORS preflight issue for payment endpoint 2026-02-07 3
