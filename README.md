@@ -169,3 +169,4 @@ Copy `.env.example` to `.env` in each directory and fill in the values.
 // wip: chore: clean up unused imports and lint warnings 2026-02-06 2
 // wip: feat(payments): auto-enroll student after payment confirmation 2026-02-07 0
 // wip: chore: clean up unused imports and lint warnings 2026-02-07 1
+// wip: feat(admin): add course moderation publish and unpublish 2026-02-07 2
